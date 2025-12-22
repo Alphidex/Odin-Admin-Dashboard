@@ -1,91 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="top-level">
-        <nav>
-            <div class="sidebar-title">
-                <img src="./images/dashboard.svg" alt="Dashboard Icon">
-                <h1>Dashboard</h1>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/home.svg" alt="Home Icon">
-                <h2>Home</h2>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/profile.svg" alt="Profile Icon">
-                <h2>Profile</h2>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/messages.svg" alt="Messages Icon">
-                <h2>Messages</h2>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/history.svg" alt="History Icon">
-                <h2>History</h2>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/tasks.svg" alt="Tasks Icon">
-                <h2>Tasks</h2>
-            </div>
-            <div class="sidebar-item">
-                <img src="./images/settings.svg" alt="Settings Icon">
-                <h2>Settings</h2>
-            </div>
-        </nav>
-        <aside>
-            <header>
-                <img src="./images/search.svg" alt="Search Icon">
-                <input type="text">
-                <img src="./images/bell.svg" alt="Notification Bell Icon">
-                <button><img src="./images/avatar0.svg" alt="User Avatar"></button>
-                <h2>Daniel Jornea</h2>
-                
-                <button><img src="./images/avatar0.svg" alt="User Avatar"></button>
+    <nav>
+        <div class="sidebar-item">
+            <img src="./images/dashboard.svg" alt="Dashboard Icon">
+            <h1>Dashboard</h1>
+        </div>
+        <div class="sidebar-item">
+            <img src="./images/home.svg" alt="Home Icon">
+            <h2>Home</h2>
+        </div>
+        <div class="sidebar-item">
+            <img src="./images/profile.svg" alt="Profile Icon">
+            <h2>Profile</h2>
+        </div>
+        <div class="sidebar-item">
+            <img src="./images/messages.svg" alt="Messages Icon">
+            <h2>Messages</h2>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="sidebar-item">
+            <img src="./images/history.svg" alt="History Icon">
+            <h2>History</h2>
+        </div>
+        <div class="sidebar-item">
+            <img src="./images/tasks.svg" alt="Tasks Icon">
+            <h2>Tasks</h2>
+        </div>
+        <div class="sidebar-item">
+            <img src="./images/settings.svg" alt="Settings Icon">
+            <h2>Settings</h2>
+        </div>
+    </nav>
+    <header>
+        <div class="header-top">
+            <label for="search"><img src="./images/search.svg" alt="Search Icon"></label>
+            <input id="search" type="text">
+            <div class="separator"></div>
+            <img src="./images/bell.svg" alt="Notification Bell Icon">
+            <img src="./images/avatar0.svg" alt="User Avatar">
+            <h2>Daniel Jornea</h2>
+        </div>
+
+        <div class="header-bottom">
+            <img src="./images/avatar0.svg" alt="User Avatar">
+            <div class="profile-greeting">
                 <p>Hi there,</p>
                 <h1>Daniel Jornea (@dj)</h1>
+            </div>
 
-                <button>New</button>
-                <button>Upload</button>
-                <button>Share</button>
-            </header>
-            <main>
-                <h2>Your Projects</h2>
+            <div class="separator"></div>
+
+            <button>New</button>
+            <button>Upload</button>
+            <button>Share</button>
+        </div>
+    </header>
+    <main>
+        <div class="main-content">
+            <h2>Your Projects</h2>
+            <div class="cards-container">
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
                 <div class="card-container">
                     <h2>Project Title</h2>
-                    <p>lorem</p>
-                    <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img src="./images/share.svg" alt="Share Icon"></div>
-            </main>
-        </aside>
-        <footer>Attributions: 
-            <a href="https://www.svgrepo.com/author/Ceria%20Studio/">Thanks to Ceria Studio for profile icons</a>
-            <a href="https://www.svgrepo.com/author/Mary%20Akveo/">Thanks to Mary Akveo for other icons</a>
-        </footer>
-    </div>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, laudantium ipsam velit modi
+                        atque, ducimus corporis, nostrum iure laboriosam aut error cumque fugiat architecto quisquam
+                        ipsa
+                        unde eligendi maxime hic?</p>
+                    <div class="card-buttons">
+                        <img src="./images/star.svg" alt="Star Icon"><img src="./images/view.svg" alt="View Icon"><img
+                            src="./images/share.svg" alt="Share Icon">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-sidebar">
+            <h1>Announcements</h1>
+            <div class="info-container">
+                <h2>Site Maintenance</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi delectus eligendi fugiat dolorem quas.</p>
+
+                <hr>
+
+                <h2>Community Post</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi delectus eligendi fugiat dolorem quas.</p>
+
+                <hr>
+
+                <h2>Updated Privacy Notice</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi delectus eligendi fugiat dolorem quas.</p>
+            </div>
+            <h1>Trending</h1>
+            <div class="info-container">
+                <div class="item">
+                    <img src="./images/avatar1.svg" alt="A1 Demo">
+                    <div>
+                        <h2>Jane Doe</h2>
+                        <p>@janedoe • 2.5k Followers</p>                        
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="item">
+                    <img src="./images/avatar2.svg" alt="A2 Demo">
+                    <div>
+                        <h2>John Smith</h2>
+                        <p>@johnsmith • 3.1k Followers</p>                        
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="item">
+                    <img src="./images/avatar3.svg" alt="A3 Demo">
+                    <div>
+                        <h2>Alice Johnson</h2>
+                        <p>@alicej • 4.7k Followers</p>                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
 </body>
+
 </html>
